@@ -1,0 +1,15 @@
+# Build
+bin/
+obj/
+
+# User settings
+appsettings.Development.json
+
+# VS Code
+.vscode/
+
+# Rider
+.idea/
+
+# macOS
+.DS_Store
